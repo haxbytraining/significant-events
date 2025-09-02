@@ -1,0 +1,32 @@
+{
+  "version": "3.88.32574.0",
+  "course_id": "649QhN2v4bJ_course_id",
+  "title": "Significant Event Activity",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Can you reflect on the audit process in your practice, where changes made and did they reduce the risk?"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5yElcLaq92Z",
+      "title": "Can you reflect on the audit process in your practice, where changes made and did they reduce the risk?",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6bdT0qx28zF",
+      "title": "Results Slide",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 634
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}
